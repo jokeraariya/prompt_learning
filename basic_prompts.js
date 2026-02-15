@@ -1,3 +1,4 @@
+// PR submission update
 function toCamelCase(str) {
     return str
         .split(' ')
